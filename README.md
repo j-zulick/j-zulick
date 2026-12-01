@@ -14,3 +14,20 @@ For automation examples, inspect PageVet’s [n8n guard workflow](https://github
 - **[Firecrawl self-hosting notes](https://github.com/j-zulick/firecrawl/blob/main/ops/README.md)**: how a self-hosted Firecrawl fork is deployed with Komodo, sized for a small server, kept running when its browser crashes, and checked with a smoke test.
 - **[Workflow hosting with Komodo](https://github.com/j-zulick/workflow-hosting-with-komodo)**: Docker Compose guides for running, updating and checking n8n and Windmill.
 - Editorial workflow examples for Dify: [content automation](https://github.com/j-zulick/dify.ai-content-automation) and [content reviewer](https://github.com/j-zulick/content-reviewer-updater).
+
+## Publication and release
+
+- Check the default branch, relevant PRs, tags, releases, assets, and workflow
+  triggers before publishing. Continue matching work. If the requested result
+  already exists, verify it and report the existing URL.
+- Keep documentation-only changes on the default branch through the normal
+  review process. Create a release when requested or when this repository's
+  distribution process requires one. Preserve published tags. If a write times
+  out, inspect the remote state before retrying.
+- Run this repository's required checks on the candidate being delivered.
+  Verify the actual user path. Open the rendered docs or demo, or download
+  and run the published asset when the task includes a release.
+- Lead public examples with the user, their decision, and a working result.
+  Label fixtures, recorded observations, and measured outcomes. Link evidence
+  for claims, preserve upstream credit, and review public files and assets
+  for confidential material and credentials.
