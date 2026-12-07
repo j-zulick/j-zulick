@@ -15,3 +15,4 @@ For automation examples, inspect PageVet’s [n8n guard workflow](https://github
 - **[Firecrawl self-hosting notes](https://github.com/j-zulick/firecrawl/blob/main/ops/README.md)**: how a self-hosted Firecrawl fork is deployed with Komodo, sized for a small server, kept running when its browser crashes, and checked with a smoke test.
 - **[Workflow hosting with Komodo](https://github.com/j-zulick/workflow-hosting-with-komodo)**: Docker Compose guides for running, updating and checking n8n and Windmill.
 - Editorial workflow examples for Dify: [content automation](https://github.com/j-zulick/dify.ai-content-automation) and [content reviewer](https://github.com/j-zulick/content-reviewer-updater).
+- [100x Engineer Skill fork](https://github.com/j-zulick/100x-engineer-skill/blob/main/docs/examples/release-readiness/README.md) — replay a release check that shows when a CLI change is ready and when stale evidence puts it on hold.
