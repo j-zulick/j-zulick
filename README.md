@@ -10,7 +10,7 @@ SEO, GEO and growth product work, with tools that show the evidence behind each 
 For automation examples, inspect PageVet’s [n8n guard workflow](https://github.com/j-zulick/pagevet/blob/main/integrations/n8n/pagevet-guard.workflow.json) and [Windmill rescan script](https://github.com/j-zulick/pagevet/blob/main/integrations/windmill/pagevet_rescan.py).
 
 ## Also
-- **[SEO Evidence Lab](https://github.com/j-zulick/seo-evidence-lab)**: explains why an SEO finding changed, by replaying the original and edited passages against versioned guidance. [Walk through the released example](https://github.com/j-zulick/seo-evidence-lab/blob/v0.3.0/docs/DEMO-WALKTHROUGH.md).
+- **[SEO Evidence Lab](https://github.com/j-zulick/seo-evidence-lab)**: explains why an SEO finding changed, by replaying the original and edited passages against versioned guidance. [Walk through the released example](https://github.com/j-zulick/seo-evidence-lab/blob/v0.3.1/docs/DEMO-WALKTHROUGH.md).
 - **[Crawlee Server](https://github.com/j-zulick/crawlee-server)**: a self-hosted crawling API with bounded crawls, optional Firecrawl rendering for pages built by scripts, and a [deployment guide](https://github.com/j-zulick/crawlee-server/blob/main/DEPLOYMENT.md).
 - **[Firecrawl self-hosting notes](https://github.com/j-zulick/firecrawl/blob/main/ops/README.md)**: how a self-hosted Firecrawl fork is deployed with Komodo, sized for a small server, kept running when its browser crashes, and checked with a smoke test.
 - **[Workflow hosting with Komodo](https://github.com/j-zulick/workflow-hosting-with-komodo)**: Docker Compose guides for running, updating and checking n8n and Windmill.
